@@ -1,5 +1,3 @@
-## Getting started 
-
 ### Technology used
 
 * Frontend
