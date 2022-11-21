@@ -1,6 +1,6 @@
 ## Git commit message 
 
-Please add a suitable emoji as prefix to your git commit message. Based on [parmentf](https://gist.github.com/parmentf)/[GitCommitEmoji.md](https://gist.github.com/parmentf/035de27d6ed1dce0b36a)
+Add a suitable emoji as prefix to your git commit message. Based on [parmentf](https://gist.github.com/parmentf)/[GitCommitEmoji.md](https://gist.github.com/parmentf/035de27d6ed1dce0b36a)
 
 
 |   Commit type              | Emoji                                         |
