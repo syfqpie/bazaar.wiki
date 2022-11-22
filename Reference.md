@@ -8,7 +8,7 @@ Add a suitable emoji as prefix to your git commit message. Based on [parmentf](h
 | Initial commit             | :tada: `:tada:`                               |
 | Version tag                | :bookmark: `:bookmark:`                       |
 | New feature                | :sparkles: `:sparkles:`                       |
-| New component              | :hammer_and_pick: `:hammer_and_pick:`         |
+| Design change              | :hammer_and_pick: `:hammer_and_pick:`         |
 | Bugfix                     | :bug: `:bug:`                                 |
 | Metadata                   | :card_index: `:card_index:`                   |
 | Documentation              | :books: `:books:`                             |
