@@ -48,5 +48,7 @@ Add a suitable emoji as prefix to your git commit message. Based on [parmentf](h
 | Breaking changes           | :boom: `:boom:`                               |
 | Code review changes        | :ok_hand: `:ok_hand:`                         |
 | Accessibility              | :wheelchair: `:wheelchair:`                   |
+| Add image                  | :inbox_tray: `:inbox_tray:`                   |
+| Remove image               | :outbox_tray: `:outbox_tray:`                 |
 | Move/rename repository     | :truck: `:truck:`                             |
 | Other                      | [Be creative](http://www.emoji-cheat-sheet.com/)  |
